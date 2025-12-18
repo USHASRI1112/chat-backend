@@ -55,7 +55,7 @@ This is the **backend** service for the Quick Chat Application – a real-time, 
 ### Clone and Install
 
 ```bash
-git clone https://github.com/NikithaMedikonda/quickchat-backend.git
+git clone https://github.com/USHASRI1112/chat-backend.git
 cd backend
 npm install
 ```
